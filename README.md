@@ -7,3 +7,12 @@
   <h1>❤️</h1>
   <p>愿你每天开心，永远拥有热爱。</p>
 </div>
+<div align="center">
+
+<img src="./heart.svg" width="300">
+
+# ❤️ Love You ❤️
+
+愿生活有惊喜，愿每天有快乐。
+
+</div>
