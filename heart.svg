@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" rx="30" fill="#fff0f5"/>
+
+  <g transform="translate(150 150)">
+    <path
+      d="M0 75
+         C-25 55 -95 -5 -95 -50
+         C-95 -100 -30 -110 0 -55
+         C30 -110 95 -100 95 -50
+         C95 -5 25 55 0 75"
+      fill="#ff3366">
+
+      <animateTransform
+        attributeName="transform"
+        type="scale"
+        values="1;1.15;1;1.10;1"
+        dur="1s"
+        repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="150" y="260"
+        text-anchor="middle"
+        font-size="22"
+        fill="#ff3366"
+        font-family="Arial">
+    Love You ❤️
+  </text>
+</svg>
