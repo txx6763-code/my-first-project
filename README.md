@@ -9,7 +9,7 @@
 </div>
 <div align="center">
 
-<img src="./heart.svg" width="300">
+<img src="./heart.svg" width="100">
 
 # ❤️ Love You ❤️
 
